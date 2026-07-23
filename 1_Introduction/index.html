@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Software Mentor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <div>
+          <h1>AI Software Mentor</h1>
+          <p class="subtext">
+            Turn complex engineering guidance into calm, practical advice with a
+            modern experience.
+          </p>
+        </div>
+        <button class="toggle" id="themeToggle" type="button">🌙 Dark</button>
+      </div>
+
+      <div class="panel">
+        <label for="prompt">What would you like to ask?</label>
+        <textarea id="prompt">
+Act as a software engineer and mentor me on the best practices to grow in software engineering.</textarea
+        >
+        <div class="actions">
+          <button class="primary-btn" id="askBtn" type="button">
+            Get Advice
+          </button>
+        </div>
+        <div class="status" id="status">Waiting for your request...</div>
+        <div class="results" id="result"></div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
