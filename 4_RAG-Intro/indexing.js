@@ -6,9 +6,11 @@ import { PDFLoader } from "@langchain/community/document_loaders/fs/pdf";
 import { OpenAIEmbeddings } from "@langchain/openai";
 import { QdrantVectorStore } from "@langchain/qdrant";
 
-dotenv.config({ path: path.resolve("../.env") });
+dotenv.config(); //if file run from root folder, it will load .env file directly from root
+// dotenv.config({ path: path.resolve("../.env") }); if file run from the current folder, it resolves the path and load .env file from root
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const pdfPath = path.join(__dirname, "Software.pdf");
+const pdfPath = path.join(__dirname, "software.pdf");
 
 async function generateVectorEmbeddingsForFile(filePath) {
   //load the file
@@ -16,7 +18,10 @@ async function generateVectorEmbeddingsForFile(filePath) {
   //convert to text and perform chunking page by page
   const document = await pdfLoader.load();
 
-  console.log("ENV Key:", JSON.stringify(process.env.OPENAI_API_KEY));
+  console.log(
+    "ENV Key:",
+    process.env.OPENAI_API_KEY ? "Loaded ✅" : "Missing ❌",
+  );
 
   //create vector embeddings
   const embeddings = new OpenAIEmbeddings({

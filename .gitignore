@@ -1,4 +1,8 @@
 node_modules/
 **/.env
 codersgyan/
-Software.pdf/
+# 4_RAG-Intro/software.pdf
+
+**/software.pdf
+Project-subtitle/
+**/subtitle.vtt
