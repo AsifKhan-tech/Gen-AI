@@ -1,5 +1,6 @@
 {
 	"dependencies": {
+		"@anthropic-ai/sdk": "^0.115.0",
 		"openai": "^6.49.0"
 	}
 }

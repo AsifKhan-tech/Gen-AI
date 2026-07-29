@@ -1,0 +1,17 @@
+{
+  "name": "3_building-ai-agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "openai-sdk.js",
+  "scripts": {
+    "dev": "node ./openai-sdk.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

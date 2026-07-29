@@ -96,6 +96,7 @@ async function main(prompt = "") {
       console.error("Max iterations reached.");
       break;
     }
+    //completions apis (old)
     const response = await openaiClient.chat.completions.create({
       model: "gpt-4o-mini",
       messages: MESSAGES_DB,
